@@ -1,0 +1,3 @@
+git init (to initialize a local repo)
+git status (to get status of files)
+git add readme.md (add start tracking a file)
