@@ -1,3 +1,7 @@
 git init (to initialize a local repo)
 git status (to get status of files)
 git add readme.md (add start tracking a file)
+git commit -m "added my first file with this message" (took a snapshot of the code so if anything breaks up in the future, I can come back here again.)
+git add . (starts tracking all the untracked files)
+
+git log (to get history of commits)
